@@ -1,3 +1,3 @@
 # bit-infra-template
 # ניסיון  של
->ענף ניסוי של <Abed-Shrkawi
+>ענף ניסוי של Abed-Shrkawi
